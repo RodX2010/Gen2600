@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="Gen2600.cpp" />
+    <ClCompile Include="Atari2600\Atari2600.cpp">
+      <Filter>Atari2600</Filter>
+    </ClCompile>
+    <ClCompile Include="CPU\CPU.cpp">
+      <Filter>CPU</Filter>
+    </ClCompile>
+    <ClCompile Include="TIA\TIA.cpp">
+      <Filter>TIA</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Atari2600">
+      <UniqueIdentifier>{3c231b52-ac96-493d-b08a-617604c6bfd8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CPU">
+      <UniqueIdentifier>{a40c4b58-283b-427b-b749-21c338157480}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TIA">
+      <UniqueIdentifier>{2dc069fc-2a56-4ae0-9532-e4f6bee69848}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Atari2600\Atari2600.h">
+      <Filter>Atari2600</Filter>
+    </ClInclude>
+    <ClInclude Include="CPU\CPU.h">
+      <Filter>CPU</Filter>
+    </ClInclude>
+    <ClInclude Include="TIA\TIA.h">
+      <Filter>TIA</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+</Project>

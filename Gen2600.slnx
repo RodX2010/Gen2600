@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Gen2600.vcxproj" Id="b857f9f7-d1be-45ba-9391-c048b5daa055" />
+</Solution>
