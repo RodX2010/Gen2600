@@ -140,12 +140,14 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Atari2600\Atari2600.cpp" />
+    <ClCompile Include="Bus\Bus.cpp" />
     <ClCompile Include="CPU\CPU.cpp" />
     <ClCompile Include="Gen2600.cpp" />
     <ClCompile Include="TIA\TIA.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Atari2600\Atari2600.h" />
+    <ClInclude Include="Bus\Bus.h" />
     <ClInclude Include="CPU\CPU.h" />
     <ClInclude Include="TIA\TIA.h" />
   </ItemGroup>

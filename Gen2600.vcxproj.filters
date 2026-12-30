@@ -11,6 +11,9 @@
     <ClCompile Include="TIA\TIA.cpp">
       <Filter>TIA</Filter>
     </ClCompile>
+    <ClCompile Include="Bus\Bus.cpp">
+      <Filter>Bus</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Atari2600">
@@ -22,6 +25,9 @@
     <Filter Include="TIA">
       <UniqueIdentifier>{2dc069fc-2a56-4ae0-9532-e4f6bee69848}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Bus">
+      <UniqueIdentifier>{7fcd1a61-5715-4028-9f02-5241e7aac262}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Atari2600\Atari2600.h">
@@ -32,6 +38,9 @@
     </ClInclude>
     <ClInclude Include="TIA\TIA.h">
       <Filter>TIA</Filter>
+    </ClInclude>
+    <ClInclude Include="Bus\Bus.h">
+      <Filter>Bus</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
