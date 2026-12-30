@@ -54,7 +54,7 @@ int main(int argc, char *argv[])
         return -1;
     }
 
-    std::vector<UINT> FrameBuffer(g_WindowWidth * g_WindowHeight,0xFF000000);
+    std::vector<UINT> FrameBuffer(g_WindowWidth * g_WindowHeight, 0xFF000000);
     SDL_UpdateTexture(pBackBuffer, nullptr, FrameBuffer.data(), g_WindowWidth * sizeof(UINT));
 
     std::wstring FilePath = PickROM();
